@@ -1,0 +1,9 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+
+# IDE / OS
+.vs/
+.vscode/
+Thumbs.db
+.DS_Store
